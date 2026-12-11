@@ -1,0 +1,6 @@
+{
+  "name": "St. Jude Hospital Appointment Booking",
+  "description": "Java 17 Maven hospital appointment booking system with externalized configuration, System.nanoTime timing instrumentation, structured validation, JUnit 5 tests, GitHub Actions CI, and an interactive workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
